@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ habit }} - Calendar</title>
+</head>
+<body>
+    <h1>{{ habit }} - Calendar</h1>
+
+    <ul>
+        {% for day, done in checks.items() %}
+        <li>{{ day }} — {% if done %}✔{% else %}✘{% endif %}</li>
+        {% endfor %}
+    </ul>
+
+    <a href="/">Back</a>
+</body>
+</html>

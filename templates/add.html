@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Habit Tracker</title>
+</head>
+<body>
+    <h1>Habit Tracker</h1>
+
+    <a href="/add">+ Add New Habit</a>
+
+    <h2>Your Habits</h2>
+    <ul>
+        {% for h in habits %}
+        <li>
+            {{ h }}
+            {% if today in daily_checks.get(h, {}) %}
+                ✔ Done today
+            {% else %}
+                <a href="/check/{{ h }}">Mark done</a>
+            {% endif %}
+            | <a href="/calendar/{{ h }}">Calendar</a>
+        </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

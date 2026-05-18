@@ -2,11 +2,12 @@
 <html>
 <head>
     <title>Habit Tracker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
     <h1>Habit Tracker</h1>
 
-    <a href="/add">+ Add New Habit</a>
+    <a href="{{ url_for('add_habit') }}">+ Add New Habit</a>
 
     <h2>Your Habits</h2>
     <ul>
